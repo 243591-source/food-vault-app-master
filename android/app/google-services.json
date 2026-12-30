@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1070731517683",
+    "project_id": "food-vault-app-master",
+    "storage_bucket": "food-vault-app-master.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1070731517683:android:a04147600faefeded7e186",
+        "android_client_info": {
+          "package_name": "com.android.application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnp1XVk-o-C0gqX48FLhuX17yM7tUoBAM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1070731517683:android:4be5da3b412e7805d7e186",
+        "android_client_info": {
+          "package_name": "com.example.cook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnp1XVk-o-C0gqX48FLhuX17yM7tUoBAM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
